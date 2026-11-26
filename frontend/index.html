@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventário de RPG</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⚔️ Inventário de RPG</h1>
+    <p>Gerencie itens e categorias</p>
+  </header>
+
+  <!-- Área de mensagens (sucesso / erro) -->
+  <div id="mensagem" class="mensagem oculto" role="alert"></div>
+
+  <main>
+    <!-- ===== FORMULÁRIO DE ITEM (cadastro e edição) ===== -->
+    <section class="card">
+      <h2 id="titulo-form">Novo item</h2>
+      <form id="form-item" novalidate>
+        <div class="campo">
+          <label for="nome">Nome <span class="obrigatorio">*</span></label>
+          <input type="text" id="nome" maxlength="100" autocomplete="off">
+          <small class="erro" id="erro-nome"></small>
+        </div>
+
+        <div class="campo">
+          <label for="raridade">Raridade <span class="obrigatorio">*</span></label>
+          <select id="raridade">
+            <option value="">Selecione...</option>
+            <option value="COMUM">Comum</option>
+            <option value="INCOMUM">Incomum</option>
+            <option value="RARO">Raro</option>
+            <option value="EPICO">Épico</option>
+            <option value="LENDARIO">Lendário</option>
+          </select>
+          <small class="erro" id="erro-raridade"></small>
+        </div>
+
+        <div class="campo">
+          <label for="preco">Preço (ouro) <span class="obrigatorio">*</span></label>
+          <input type="number" id="preco" step="0.01">
+          <small class="erro" id="erro-preco"></small>
+        </div>
+
+        <div class="campo">
+          <label for="nivelMinimo">Nível mínimo</label>
+          <input type="number" id="nivelMinimo" step="1">
+          <small class="erro" id="erro-nivelMinimo"></small>
+        </div>
+
+        <div class="campo">
+          <label for="categoria">Categoria <span class="obrigatorio">*</span></label>
+          <select id="categoria">
+            <option value="">Carregando...</option>
+          </select>
+          <small class="erro" id="erro-categoria"></small>
+        </div>
+
+        <div class="acoes">
+          <button type="submit" id="btn-salvar" class="primario">Salvar</button>
+          <button type="button" id="btn-cancelar" class="secundario oculto">Cancelar edição</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Coluna da direita: listagem + categorias -->
+    <div class="coluna">
+    <!-- ===== LISTAGEM DE ITENS ===== -->
+    <section class="card">
+      <div class="cabecalho-lista">
+        <h2>Itens</h2>
+        <input type="search" id="busca" placeholder="Buscar por nome..." autocomplete="off">
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nome</th>
+              <th>Raridade</th>
+              <th>Preço (ouro)</th>
+              <th>Nível mín.</th>
+              <th>Categoria</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-itens"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIAS ===== -->
+    <section class="card">
+      <h2>Categorias</h2>
+      <form id="form-categoria" class="linha" novalidate>
+        <div class="campo expande">
+          <label for="nome-categoria">Nova categoria <span class="obrigatorio">*</span></label>
+          <input type="text" id="nome-categoria" maxlength="50" autocomplete="off">
+          <small class="erro" id="erro-nome-categoria"></small>
+        </div>
+        <button type="submit" id="btn-add-categoria" class="primario">Adicionar</button>
+      </form>
+      <ul id="lista-categorias" class="lista-categorias"></ul>
+    </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

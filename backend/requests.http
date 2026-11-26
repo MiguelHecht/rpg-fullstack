@@ -1,0 +1,47 @@
+### Listar categorias
+GET http://localhost:8081/api/categorias
+
+### Criar categoria
+POST http://localhost:8081/api/categorias
+Content-Type: application/json
+
+{ "nome": "Grimório" }
+
+### Criar item (categoria enviada pelo id)
+POST http://localhost:8081/api/itens
+Content-Type: application/json
+
+{ "nome": "Espada Flamejante", "raridade": "EPICO", "preco": 1500.00, "nivelMinimo": 20, "categoria": { "id": 1 } }
+
+### Listar itens (já vem com a categoria junto)
+GET http://localhost:8081/api/itens
+
+### Filtrar por nome
+GET http://localhost:8081/api/itens?nome=espada
+
+### Buscar por ID
+GET http://localhost:8081/api/itens/1
+
+### Atualizar
+PUT http://localhost:8081/api/itens/1
+Content-Type: application/json
+
+{ "nome": "Espada Flamejante +1", "raridade": "LENDARIO", "preco": 3000.00, "nivelMinimo": 25, "categoria": { "id": 1 } }
+
+### Deletar item
+DELETE http://localhost:8081/api/itens/1
+
+### Erro 400 (validação)
+POST http://localhost:8081/api/itens
+Content-Type: application/json
+
+{ "nome": "", "preco": -5, "nivelMinimo": 500 }
+
+### Erro 400 (categoria inexistente)
+POST http://localhost:8081/api/itens
+Content-Type: application/json
+
+{ "nome": "Item Teste", "raridade": "COMUM", "preco": 10, "categoria": { "id": 999 } }
+
+### Erro 409 (excluir categoria com itens vinculados)
+DELETE http://localhost:8081/api/categorias/1

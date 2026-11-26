@@ -1,0 +1,14 @@
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\config\CorsConfig.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\config\DadosIniciais.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\controller\CategoriaController.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\controller\ItemController.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\exception\ConflitoException.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\exception\DadoInvalidoException.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\exception\GlobalExceptionHandler.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\exception\RecursoNaoEncontradoException.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\model\Categoria.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\model\Item.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\model\Raridade.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\repository\CategoriaRepository.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\repository\ItemRepository.java
+C:\Users\fabio\OneDrive\Documentos\comp facu 2\Desenvolvimento de sistemas\projetos - 2.0\rpg-fullstack\rpg-fullstack\backend\src\main\java\com\rpg\api\RpgApiApplication.java
